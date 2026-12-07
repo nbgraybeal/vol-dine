@@ -1,7 +1,7 @@
 {
   "location": "Stokely Dining Hall",
   "source_url": "https://dining.utk.edu/vendor/stokely-dining-hall/",
-  "retrieved_at": "2026-12-06T18:50:15.671787+00:00",
+  "retrieved_at": "2026-12-07T01:06:48.321750+00:00",
   "stations": {
     "bakery": {
       "id": "65003",
@@ -28632,65 +28632,65 @@
           "name": "Lunch",
           "menuItems": [
             {
-              "id": "105839",
-              "name": "Cheesy  Chicken Tortilla Soup",
+              "id": "105895",
+              "name": "Broccoli  Cheddar Soup",
               "nutrition": {
-                "id": "18776",
-                "description": "A rich tomato and cheese broth loaded with chicken and Mexican spices",
+                "id": "18717",
+                "description": "Fresh cut broccoli and seasonings simmered in a velvety smooth cheese sauce",
                 "serving_size": "6 fl oz",
-                "ingredient_statement": "Chicken Cheese Tortilla Soup (WATER, DICED TOMATOES IN TOMATO JUICE, TOMATO PUREE (WATER, TOMATO PASTE), WHITE CHICKEN MEAT, COOKED KIDNEY BEANS, CORN, CARROTS, GREEN CHILI PEPPERS, COOKED GARBANZO BEANS, ONIONS, MODIFIED FOOD STARCH, CONTAINS LESS THAN 2% OF: CORN TORTILLA (CORN, WATER), SALT, CHICKEN MEAT INCLUDING CHICKEN JUICES, CHICKEN FAT, WHITE CORN FLOUR, JALAPENO PEPPERS, SPICES, YEAST EXTRACT, FLAVORING, POTATO STARCH, SUGAR, GARLIC**, RECONSTITUTED SKIM MILK, CILANTRO, TURMERIC, DISODIUM INOSINATE, DISODIUM GUANYLATE, CARRAGEENAN, CHICKEN**, CELERY SEED, GARLIC POWDER, ONION POWDER. **DRIED)",
+                "ingredient_statement": "Broccoli Cheddar Cheese Soup (Water, Broccoli, Pasteurized Processed Cheddar Cheese (Cheddar Cheese [Pasteurized Milk, Cheese Culture, Salt, Enzymes], Water, Sodium Phosphate, Milkfat, Salt, Apocarotenal [Color]), Pasteurized Process Cheese Spread (American Cheese [Cultured Milk, Salt, Enzymes], Water, Whey, Sodium Phosphate, Whey Protein Concentrate, Skim Milk, Salt, Milkfat, Artificial Color), Heavy Cream, Yellow Onions, Modified Food Starch, Broccoli Puree, Contains less than 2% of Salt, Cooked Chicken Meat, Sugar, Chicken Fat, Yeast Extract, Chicken Stock, Sodium Phosphate, Mono- and Diglycerides, Whey Powder, Hydrolyzed Corn Protein, Powdered Butter Blend (Whey Solids, Enzyme Modified Butter, Maltodextrin, Salt, Dehydrated Butter, Guar Gum, Annatto [Color], Turmeric [Color]), Onion Powder, Disodium Inosinate and Disodium Guanylate, Turmeric, Natural Flavor, Yellow 5, Red 40.)",
                 "primary_attributes": {
                   "calories": {
                     "label": "Calories",
-                    "value": null
+                    "value": "190"
                   },
                   "total_fat": {
                     "label": "Total Fat",
-                    "value": null
+                    "value": "13.0g"
                   },
                   "saturated_fat": {
                     "label": "Saturated Fat",
-                    "value": null
+                    "value": "7.5g"
                   },
                   "trans_fat": {
                     "label": "Trans Fat",
-                    "value": null
+                    "value": "0.0g"
                   },
                   "cholesterol": {
                     "label": "Cholesterol",
-                    "value": null
+                    "value": "35mg"
                   },
                   "sodium": {
                     "label": "Sodium",
-                    "value": null
+                    "value": "1083mg"
                   },
                   "carbohydrate": {
                     "label": "Carbohydrate",
-                    "value": null
+                    "value": "11g"
                   },
                   "fiber": {
                     "label": "Fiber",
-                    "value": null
+                    "value": "1g"
                   },
                   "total_sugars": {
                     "label": "Total Sugars",
-                    "value": null
+                    "value": "4g"
                   },
                   "protein": {
                     "label": "Protein",
-                    "value": null
+                    "value": "7.4g"
                   },
                   "calcium": {
                     "label": "Calcium",
-                    "value": null
+                    "value": "222.2mg"
                   },
                   "iron": {
                     "label": "Iron",
-                    "value": null
+                    "value": "0.5mg"
                   },
                   "potassium": {
                     "label": "Potassium",
-                    "value": null
+                    "value": "180mg"
                   }
                 },
                 "allergen_attributes": {
@@ -28721,8 +28721,8 @@
                   },
                   "contains_gluten": {
                     "label": "Contains Gluten",
-                    "value": "U",
-                    "formatted_value": "Unknown"
+                    "value": "N",
+                    "formatted_value": "No"
                   },
                   "contains_peanut": {
                     "label": "Contains Peanut",
