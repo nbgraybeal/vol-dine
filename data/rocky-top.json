@@ -1,36 +1,36 @@
 {
   "location": "Rocky Top Dining Hall",
   "source_url": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
-  "retrieved_at": "2026-12-14T08:11:29.153188+00:00",
+  "retrieved_at": "2026-12-15T05:33:44.849479+00:00",
   "stations": {
-    "grill": {
-      "id": "125437",
-      "name": "Grill ",
+    "tex-mex": {
+      "id": "165394",
+      "name": "Tex Mex",
       "mealPeriods": {
         "3": {
           "id": "3",
           "name": "Dinner",
           "menuItems": [
             {
-              "id": "105092",
-              "name": "Chicken Crispy Breast",
+              "id": "105358",
+              "name": "Mexican Baked Fish",
               "nutrition": {
-                "id": "12646",
-                "description": "Golden, breaded chicken breast fried to perfection served on a toasted bun",
+                "id": "12193",
+                "description": "Baked Pollock topped with tomato, corn, poblanos and cilantro",
                 "serving_size": "each",
-                "ingredient_statement": "Breaded Chicken Breast Fillet (Boneless, skinless chicken breast with rib meat, water, salt, sodium phosphates, seasoning [flavors, maltodextrin, sugar, salt, vegetable stock (carrot, onion, celery), garlic powder], modified food starch.BREADED WITH: Wheat flour, water, salt, contains 2% or less of:  wheat gluten, baking soda, celery seed, dextrose, extractives of paprika, annatto and turmeric, garlic powder, leavening (sodium bicarbonate), lemon juice solids, maltodextrin, onion powder, soybean oil, sugar, yeast, yeast extract, yellow corn flour. Breading set in vegetable oil.), Roll (unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid), water, high fructose corn syrup, yeast, contains 2% or less of each of the following: wheat gluten, salt, soybean oil, dough conditioners, contains one of more of the following: sodium stearoyl lactylate, calcium stearoyl lactylate, monoglycerides, mono- and diglycerides, distilled monoglycerides, calcium peroxide, calcium iodate, datem, ethoxylated mono- and diglycerides, enzymes, ascorbic acid), monocalcium phosphate, sesame flour, soy lecithin, calcium propionate (to retard spoilage). if seeded, sesame seeds added.)",
+                "ingredient_statement": "Pollock, Corn Kernels, Poblano Chili Pepper, Tomato, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Cilantro, Garlic, Kosher Salt, Cumin, Black Pepper",
                 "primary_attributes": {
                   "calories": {
                     "label": "Calories",
-                    "value": "380"
+                    "value": "90"
                   },
                   "total_fat": {
                     "label": "Total Fat",
-                    "value": "15.5g"
+                    "value": "2.5g"
                   },
                   "saturated_fat": {
                     "label": "Saturated Fat",
-                    "value": "2.5g"
+                    "value": "0.5g"
                   },
                   "trans_fat": {
                     "label": "Trans Fat",
@@ -38,46 +38,46 @@
                   },
                   "cholesterol": {
                     "label": "Cholesterol",
-                    "value": "50mg"
+                    "value": "35mg"
                   },
                   "sodium": {
                     "label": "Sodium",
-                    "value": "774mg"
+                    "value": "163mg"
                   },
                   "carbohydrate": {
                     "label": "Carbohydrate",
-                    "value": "41g"
+                    "value": "6g"
                   },
                   "fiber": {
                     "label": "Fiber",
-                    "value": "0g"
+                    "value": "1g"
                   },
                   "total_sugars": {
                     "label": "Total Sugars",
-                    "value": "4g"
+                    "value": "1g"
                   },
                   "protein": {
                     "label": "Protein",
-                    "value": "20.7g"
+                    "value": "10.6g"
                   },
                   "calcium": {
                     "label": "Calcium",
-                    "value": "73.4mg"
+                    "value": "17.3mg"
                   },
                   "iron": {
                     "label": "Iron",
-                    "value": "2.1mg"
+                    "value": "0.4mg"
                   },
                   "potassium": {
                     "label": "Potassium",
-                    "value": "320mg"
+                    "value": "230mg"
                   }
                 },
                 "allergen_attributes": {
                   "contains_soy": {
                     "label": "Contains Soy",
-                    "value": "Y",
-                    "formatted_value": "Yes"
+                    "value": "N",
+                    "formatted_value": "No"
                   },
                   "contains_eggs": {
                     "label": "Contains Eggs",
@@ -86,8 +86,8 @@
                   },
                   "contains_fish": {
                     "label": "Contains Fish",
-                    "value": "N",
-                    "formatted_value": "No"
+                    "value": "Y",
+                    "formatted_value": "Yes"
                   },
                   "contains_milk": {
                     "label": "Contains Milk",
@@ -96,13 +96,13 @@
                   },
                   "contains_wheat": {
                     "label": "Contains Wheat",
-                    "value": "Y",
-                    "formatted_value": "Yes"
+                    "value": "N",
+                    "formatted_value": "No"
                   },
                   "contains_gluten": {
                     "label": "Contains Gluten",
-                    "value": "Y",
-                    "formatted_value": "Yes"
+                    "value": "N",
+                    "formatted_value": "No"
                   },
                   "contains_peanut": {
                     "label": "Contains Peanut",
@@ -111,8 +111,8 @@
                   },
                   "contains_sesame": {
                     "label": "Contains Sesame",
-                    "value": "Y",
-                    "formatted_value": "Yes"
+                    "value": "N",
+                    "formatted_value": "No"
                   },
                   "contains_shellfish": {
                     "label": "Contains Shellfish",
@@ -123,6 +123,134 @@
                     "label": "Contains Tree Nuts",
                     "value": "N",
                     "formatted_value": "No"
+                  }
+                },
+                "dietary_attributes": {
+                  "vegan": {
+                    "label": "Vegan",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "vegetarian": {
+                    "label": "Vegetarian",
+                    "value": "N",
+                    "formatted_value": "No"
+                  }
+                }
+              }
+            },
+            {
+              "id": "105357",
+              "name": "Slow-Braised Beef",
+              "nutrition": {
+                "id": "429",
+                "description": "Slow-braised beef with chilies, lime and spices.",
+                "serving_size": "4 fl oz",
+                "ingredient_statement": "Beef Chuck, Water, Guajillo Paste (WATER, DRIED CHILES, SALT, CONTAINS 2% OR LESS OF CITRIC ACID, POTASSIUM SORBATE AND SODIUM BENZOATE AS PRESERVATIVES), Onion, Chili Paste (WATER, DEHYDRATED ANCHO PEPPERS, DEHYDRATED PASILLA PEPPERS, SPICES, CONTAINS 2% OR LESS OF SALT, MODIFIED FOOD STARCH, CORN OIL, DISTILLED VINEGAR, DEHYDRATED GARLIC, DEHYDRATED ONION, CITRIC ACID (TO ACIDIFY)), Lime Juice, Cider Vinegar, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Garlic, Coriander, Cumin, Beef Base (ROASTED BEEF AND CONCENTRATED BEEF STOCK, MALTODEXTRIN, AUTOLYZED YEAST EXTRACT, HYDROLYZED CORN PROTEIN, CORN STARCH, CARROT PURÉE, NATURAL FLAVORS, DISODIUM INOSINATE AND DISODIUM GUANYLATE, 2% OR LESS OF SALT, CARAMEL COLOR, VEGETABLE OIL (CORN AND/OR CANOLA OIL), PAPRIKA (COLOR), POTATO STARCH, DEXTROSE, LACTIC ACID.), Dried Oregano, Kosher Salt, Black Pepper",
+                "primary_attributes": {
+                  "calories": {
+                    "label": "Calories",
+                    "value": "90"
+                  },
+                  "total_fat": {
+                    "label": "Total Fat",
+                    "value": "4.5g"
+                  },
+                  "saturated_fat": {
+                    "label": "Saturated Fat",
+                    "value": "1.0g"
+                  },
+                  "trans_fat": {
+                    "label": "Trans Fat",
+                    "value": "0.0g"
+                  },
+                  "cholesterol": {
+                    "label": "Cholesterol",
+                    "value": "30mg"
+                  },
+                  "sodium": {
+                    "label": "Sodium",
+                    "value": "222mg"
+                  },
+                  "carbohydrate": {
+                    "label": "Carbohydrate",
+                    "value": "4g"
+                  },
+                  "fiber": {
+                    "label": "Fiber",
+                    "value": "1g"
+                  },
+                  "total_sugars": {
+                    "label": "Total Sugars",
+                    "value": "1g"
+                  },
+                  "protein": {
+                    "label": "Protein",
+                    "value": "10.5g"
+                  },
+                  "calcium": {
+                    "label": "Calcium",
+                    "value": "19.0mg"
+                  },
+                  "iron": {
+                    "label": "Iron",
+                    "value": "1.6mg"
+                  },
+                  "potassium": {
+                    "label": "Potassium",
+                    "value": "250mg"
+                  }
+                },
+                "allergen_attributes": {
+                  "contains_soy": {
+                    "label": "Contains Soy",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_eggs": {
+                    "label": "Contains Eggs",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_fish": {
+                    "label": "Contains Fish",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_milk": {
+                    "label": "Contains Milk",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_wheat": {
+                    "label": "Contains Wheat",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_gluten": {
+                    "label": "Contains Gluten",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_peanut": {
+                    "label": "Contains Peanut",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_sesame": {
+                    "label": "Contains Sesame",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_shellfish": {
+                    "label": "Contains Shellfish",
+                    "value": "U",
+                    "formatted_value": "Unknown"
+                  },
+                  "contains_tree_nuts": {
+                    "label": "Contains Tree Nuts",
+                    "value": "U",
+                    "formatted_value": "Unknown"
                   }
                 },
                 "dietary_attributes": {
