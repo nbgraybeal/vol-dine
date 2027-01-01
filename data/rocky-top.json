@@ -1,7 +1,148 @@
 {
   "location": "Rocky Top Dining Hall",
   "source_url": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
-  "retrieved_at": "2027-01-01T02:36:29.738076+00:00",
-  "stations": {},
-  "status": "no_menu"
+  "retrieved_at": "2027-01-01T10:10:07.246391+00:00",
+  "stations": {
+    "grill-toppings": {
+      "id": "152071",
+      "name": "Grill - Toppings",
+      "mealPeriods": {
+        "3": {
+          "id": "3",
+          "name": "Dinner",
+          "menuItems": [
+            {
+              "id": "106507",
+              "name": "Thousand Island Dressing",
+              "nutrition": {
+                "id": "1828",
+                "description": "Thousand Island dressing",
+                "serving_size": "2 tablespoon",
+                "ingredient_statement": "Thousand Island Dressing (SOYBEAN OIL, CHILI SAUCE (TOMATO PUREE [WATER, TOMATO PASTE], SUGAR, DISTILLED VINEGAR, SALT, NATURAL FLAVOR, SPICE, ONION POWDER, GARLIC POWDER), HIGH FRUCTOSE CORN SYRUP, WATER, DISTILLED VINEGAR, SWEET RELISH (CUCUMBERS, HIGH FRUCTOSE CORN SYRUP, DISTILLED VINEGAR, SUGAR, SALT, MUSTARD SEEDS, DICED RED PEPPERS, WATER, XANTHAN GUM, NATURAL FLAVOR), EGG YOLK, CONTAINS LESS THAN 2% OF SALT, MUSTARD FLOUR, XANTHAN GUM, POLYSORBATE 60, ONION,* SODIUM BENZOATE (PRESERVATIVE), GARLIC,* OLEORESIN PAPRIKA (COLOR), CALCIUM DISODIUM EDTA (TO PROTECT FLAVOR), RED BELL PEPPER.* *DRIED)",
+                "primary_attributes": {
+                  "calories": {
+                    "label": "Calories",
+                    "value": "120"
+                  },
+                  "total_fat": {
+                    "label": "Total Fat",
+                    "value": "11.5g"
+                  },
+                  "saturated_fat": {
+                    "label": "Saturated Fat",
+                    "value": "2.0g"
+                  },
+                  "trans_fat": {
+                    "label": "Trans Fat",
+                    "value": "0.0g"
+                  },
+                  "cholesterol": {
+                    "label": "Cholesterol",
+                    "value": "5mg"
+                  },
+                  "sodium": {
+                    "label": "Sodium",
+                    "value": "217mg"
+                  },
+                  "carbohydrate": {
+                    "label": "Carbohydrate",
+                    "value": "4g"
+                  },
+                  "fiber": {
+                    "label": "Fiber",
+                    "value": "0g"
+                  },
+                  "total_sugars": {
+                    "label": "Total Sugars",
+                    "value": "4g"
+                  },
+                  "protein": {
+                    "label": "Protein",
+                    "value": "0.2g"
+                  },
+                  "calcium": {
+                    "label": "Calcium",
+                    "value": "3.4mg"
+                  },
+                  "iron": {
+                    "label": "Iron",
+                    "value": "0.1mg"
+                  },
+                  "potassium": {
+                    "label": "Potassium",
+                    "value": "25mg"
+                  }
+                },
+                "allergen_attributes": {
+                  "contains_soy": {
+                    "label": "Contains Soy",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_eggs": {
+                    "label": "Contains Eggs",
+                    "value": "Y",
+                    "formatted_value": "Yes"
+                  },
+                  "contains_fish": {
+                    "label": "Contains Fish",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_milk": {
+                    "label": "Contains Milk",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_wheat": {
+                    "label": "Contains Wheat",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_gluten": {
+                    "label": "Contains Gluten",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_peanut": {
+                    "label": "Contains Peanut",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_sesame": {
+                    "label": "Contains Sesame",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_shellfish": {
+                    "label": "Contains Shellfish",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "contains_tree_nuts": {
+                    "label": "Contains Tree Nuts",
+                    "value": "N",
+                    "formatted_value": "No"
+                  }
+                },
+                "dietary_attributes": {
+                  "vegan": {
+                    "label": "Vegan",
+                    "value": "N",
+                    "formatted_value": "No"
+                  },
+                  "vegetarian": {
+                    "label": "Vegetarian",
+                    "value": "Y",
+                    "formatted_value": "Yes"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "status": "available"
 }
